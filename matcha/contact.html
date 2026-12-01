@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Kumo Matcha</title>
+  <meta name="description" content="Get in touch with Kumo Matcha about orders, brewing, wholesale or anything else.">
+  <meta name="theme-color" content="#3f6b2a">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announce">Free shipping on orders over $50 · Harvested spring 2026</div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"> Kumo Matcha</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#prepare">How to whisk</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-open" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 7h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contact-main">
+    <section class="contact-hero container">
+      <p class="eyebrow">Contact</p>
+      <h1>We'd love to <em>hear</em> from you.</h1>
+      <p class="lede">Questions about an order, brewing tips, wholesale or just want to say hi? Send us a note and a real person will reply within one business day.</p>
+    </section>
+
+    <section class="contact-layout container">
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="c-name">Name</label>
+            <input id="c-name" name="name" autocomplete="name" required>
+            <p class="field-error" id="c-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required>
+            <p class="field-error" id="c-email-err"></p>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic">
+              <option>General question</option>
+              <option value="order">An existing order</option>
+              <option>Brewing help</option>
+              <option>Wholesale &amp; cafés</option>
+              <option>Press &amp; partnerships</option>
+            </select>
+          </div>
+          <div class="field" id="order-field" hidden>
+            <label for="c-order">Order number <span class="opt-label">(optional)</span></label>
+            <input id="c-order" name="order" placeholder="e.g. KM-10234">
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" name="message" rows="6" required maxlength="2000"></textarea>
+          <p class="field-hint"><span id="c-count">0</span> / 2000</p>
+          <p class="field-error" id="c-msg-err"></p>
+        </div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+
+      <div class="contact-sent" id="contact-sent" hidden tabindex="-1">
+        <img src="assets/hero-bowl.svg" alt="" width="560" height="500">
+        <h2>Thank you, <span id="sent-name"></span>!</h2>
+        <p>Your message is on its way. We'll reply to <strong id="sent-email"></strong> within one business day. Maybe whisk a bowl while you wait?</p>
+        <a class="btn btn-ghost" href="index.html#shop">Back to the shop</a>
+      </div>
+
+      <aside class="contact-info" aria-label="Other ways to reach us">
+        <div class="info-card">
+          <span class="value-icon" aria-hidden="true">✉️</span>
+          <div><h3>Email</h3><p><a href="mailto:hello@kumomatcha.example">hello@kumomatcha.example</a></p></div>
+        </div>
+        <div class="info-card">
+          <span class="value-icon" aria-hidden="true">💬</span>
+          <div><h3>Social</h3><p>@kumomatcha on Instagram and TikTok</p></div>
+        </div>
+        <div class="info-card">
+          <span class="value-icon" aria-hidden="true">🕘</span>
+          <div><h3>Hours</h3><p>Mon–Fri, 9:00–17:00<br>Replies within 1 business day</p></div>
+        </div>
+        <div class="info-card">
+          <span class="value-icon" aria-hidden="true">☕</span>
+          <div><h3>Wholesale</h3><p>Supplying cafés and shops. Choose "Wholesale &amp; cafés" in the form.</p></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="faq container" id="faq">
+      <div class="section-head">
+        <p class="eyebrow">Quick answers</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>How long does shipping take?</summary><p>Orders leave within 24 hours on weekdays. Domestic delivery usually takes 2–4 business days. Shipping is free on orders over $50.</p></details>
+        <details><summary>How should I store my matcha?</summary><p>Keep it airtight, cool and away from light. Once opened, store it in the fridge and enjoy within 6 weeks for the best colour and flavour.</p></details>
+        <details><summary>What's the difference between Ceremonial and Daily?</summary><p>Ceremonial is made from the youngest first-harvest leaves and is best whisked with just water. Daily is bolder and designed to shine in lattes, smoothies and baking.</p></details>
+        <details><summary>Does matcha have caffeine?</summary><p>Yes, about 60–70 mg per 2 g serving, a little less than a cup of coffee. L-theanine in the leaf gives a calmer, steadier energy without the crash.</p></details>
+        <details><summary>Can I return my order?</summary><p>If you don't love it, tell us within 30 days and we'll make it right with a replacement or refund, even if the tin is opened.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30"> Kumo Matcha</a>
+      <p>© 2026 Kumo Matcha. Made with care.</p>
+      <ul><li><a href="index.html#shop">Shop</a></li><li><a href="about.html">About</a></li><li><a href="contact.html#faq">Shipping</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="ship-bar"><p id="ship-msg"></p><div class="ship-track"><div class="ship-fill" id="ship-fill"></div></div></div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="drawer-foot">
+      <div class="total"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
