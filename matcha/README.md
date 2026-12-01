@@ -8,13 +8,14 @@ Open `index.html` in a browser (or run `python3 -m http.server` in this folder).
 | File | Purpose |
 | --- | --- |
 | `index.html` | Home: hero, product grid, farm story, brewing guide, reviews, newsletter |
+| `about.html` | About page: brand story, key numbers, values, timeline, call to action |
 | `product.html` | Product page template. `product.html?id=ceremonial` shows that product |
 | `css/style.css` | Styling. Brand colours are CSS variables at the top |
 | `js/products.js` | **The catalogue:** names, sizes and prices, descriptions, taste profile, details, how-to steps |
 | `js/cart.js` | Shared by both pages: cart drawer, free-shipping bar, mobile menu, newsletter form, product cards |
 | `js/main.js` | Home page grid and filters |
 | `js/product.js` | Fills the product page: size picker, quantity, add to cart, details, related products, sticky buy bar |
-| `assets/*.svg` | All graphics: logo, hero bowl and whisk, four product illustrations, wave pattern |
+| `assets/*.svg` | All graphics: logo, hero bowl and whisk, tea-field landscape, four product illustrations, wave pattern |
 
 ## Customising
 - **Products and prices:** edit `PRODUCTS` in `js/products.js`. Adding an entry there automatically
@@ -26,4 +27,5 @@ Open `index.html` in a browser (or run `python3 -m http.server` in this folder).
 ## Before selling for real
 - **Checkout** is a demo. Connect a payment provider (Stripe Checkout, Shopify Buy Button, Snipcart…) at the `TODO` in `js/cart.js`.
 - **Newsletter** form: connect your mailing-list provider at the other `TODO`.
-- Reviews, ratings and stats (on the home and product pages) are placeholders. Replace them with real ones.
+- Reviews, ratings and stats (on the home and product pages) are placeholders.
+- The About page story, timeline years, numbers and promises (lab results, tin returns) are placeholders too. Rewrite them with your real story. Replace them with real ones.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Terraced tea fields in misty green hills at sunrise">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e2d8"/><stop offset="1" stop-color="#faf6ec"/></linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf6ec" stop-opacity="0"/><stop offset=".5" stop-color="#faf6ec" stop-opacity=".85"/><stop offset="1" stop-color="#faf6ec" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#sky)"/>
+  <circle cx="860" cy="170" r="70" fill="#f2c9b8"/>
+  <g fill="none" stroke="#e7ad97" stroke-width="4" stroke-linecap="round" opacity=".7">
+    <path d="M140 110q30-18 60 0t60 0"/><path d="M980 80q24-14 48 0t48 0"/>
+  </g>
+  <!-- far mountains -->
+  <path d="M0 260 160 150l120 70 160-120 170 130 140-90 180 110 150-80 120 60v290H0z" fill="#c4d6a4"/>
+  <rect y="210" width="1200" height="90" fill="url(#mist)"/>
+  <!-- mid hills -->
+  <path d="M0 320c140-70 300-90 460-40s300 40 440-10 240-30 300 0v250H0z" fill="#8fb34a"/>
+  <g fill="none" stroke="#6f9a35" stroke-width="6" stroke-linecap="round" opacity=".8">
+    <path d="M40 336c140-56 290-70 430-30"/><path d="M60 362c140-50 280-60 420-24"/><path d="M80 388c140-44 270-50 400-18"/>
+    <path d="M620 318c120 20 220 10 330-26"/><path d="M640 344c120 18 220 8 320-24"/><path d="M660 370c110 16 210 8 300-20"/>
+  </g>
+  <!-- shade structure -->
+  <g transform="translate(860 300)">
+    <rect x="0" y="0" width="170" height="54" fill="#213b16" opacity=".75"/>
+    <g stroke="#3b3a36" stroke-width="5"><path d="M6 0v70M84 0v70M164 0v70"/></g>
+  </g>
+  <!-- front terraces -->
+  <path d="M0 400c200-40 420-40 640 0s400 30 560 0v120H0z" fill="#6f9a35"/>
+  <g fill="#3f6b2a">
+    <path d="M0 430c210-34 420-30 640 6s390 24 560-4v22c-170 26-350 26-560-4S210 420 0 454z"/>
+    <path d="M0 480c210-30 430-26 640 6s390 20 560-2v36H0z"/>
+  </g>
+  <g fill="#a5c560">
+    <ellipse cx="120" cy="420" rx="46" ry="12"/><ellipse cx="250" cy="410" rx="46" ry="12"/><ellipse cx="380" cy="406" rx="46" ry="12"/>
+    <ellipse cx="510" cy="410" rx="46" ry="12"/><ellipse cx="760" cy="424" rx="46" ry="12"/><ellipse cx="890" cy="424" rx="46" ry="12"/><ellipse cx="1020" cy="418" rx="46" ry="12"/>
+  </g>
+  <!-- picker -->
+  <g transform="translate(640 362)">
+    <path d="M-28 6 0-22 28 6z" fill="#d9b874"/>
+    <circle cx="0" cy="12" r="10" fill="#f2c9b8"/>
+    <path d="M-14 22h28l6 40h-40z" fill="#faf6ec"/>
+    <path d="M-12 30h24v8h-24z" fill="#3f6b2a"/>
+    <ellipse cx="22" cy="44" rx="14" ry="10" fill="#c9a660"/>
+  </g>
+</svg>
