@@ -27,5 +27,5 @@ Open `index.html` in a browser (or run `python3 -m http.server` in this folder).
 ## Before selling for real
 - **Checkout** is a demo. Connect a payment provider (Stripe Checkout, Shopify Buy Button, Snipcart…) at the `TODO` in `js/cart.js`.
 - **Newsletter** form: connect your mailing-list provider at the other `TODO`.
-- Reviews, ratings and stats (on the home and product pages) are placeholders.
-- The About page story, timeline years, numbers and promises (lab results, tin returns) are placeholders too. Rewrite them with your real story. Replace them with real ones.
+- Reviews, ratings and stats (on the home and product pages) are placeholders. Replace them with real ones.
+- The About page story, timeline years, numbers and promises (lab results, tin returns) are placeholders too. Rewrite them with your real story.
