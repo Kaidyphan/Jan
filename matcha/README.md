@@ -7,17 +7,23 @@ Open `index.html` in a browser (or run `python3 -m http.server` in this folder).
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Hero, product grid, farm story, brewing guide, reviews, newsletter, cart drawer |
+| `index.html` | Home: hero, product grid, farm story, brewing guide, reviews, newsletter |
+| `product.html` | Product page template. `product.html?id=ceremonial` shows that product |
 | `css/style.css` | Styling. Brand colours are CSS variables at the top |
-| `js/main.js` | Product list (`PRODUCTS`), filters, cart with quantities and free-shipping bar, newsletter form |
+| `js/products.js` | **The catalogue:** names, sizes and prices, descriptions, taste profile, details, how-to steps |
+| `js/cart.js` | Shared by both pages: cart drawer, free-shipping bar, mobile menu, newsletter form, product cards |
+| `js/main.js` | Home page grid and filters |
+| `js/product.js` | Fills the product page: size picker, quantity, add to cart, details, related products, sticky buy bar |
 | `assets/*.svg` | All graphics: logo, hero bowl and whisk, four product illustrations, wave pattern |
 
 ## Customising
-- **Products and prices:** edit `PRODUCTS` in `js/main.js`.
-- **Free-shipping threshold:** `FREE_SHIP` in `js/main.js`.
+- **Products and prices:** edit `PRODUCTS` in `js/products.js`. Adding an entry there automatically
+  adds it to the home grid and gives it its own page at `product.html?id=<its id>`.
+- **Sizes:** each product's `options` list (label + price). The first one is the default.
+- **Free-shipping threshold:** `FREE_SHIP` in `js/products.js`.
 - **Brand name:** search for "Kumo Matcha" in `index.html`.
 
 ## Before selling for real
-- **Checkout** is a demo. Connect a payment provider (Stripe Checkout, Shopify Buy Button, Snipcart…) at the `TODO` in `js/main.js`.
+- **Checkout** is a demo. Connect a payment provider (Stripe Checkout, Shopify Buy Button, Snipcart…) at the `TODO` in `js/cart.js`.
 - **Newsletter** form: connect your mailing-list provider at the other `TODO`.
-- Reviews and stats on the page are placeholders. Replace them with real ones.
+- Reviews, ratings and stats (on the home and product pages) are placeholders. Replace them with real ones.

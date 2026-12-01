@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kumo Matcha</title>
+  <meta name="description" content="Shade-grown, stone-ground Japanese matcha. Ceremonial and daily grades, starter kits and latte blends, shipped fresh.">
+  <meta name="theme-color" content="#3f6b2a">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announce">Free shipping on orders over $50 · Harvested spring 2026</div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"> Kumo Matcha</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="index.html#story">Our farm</a></li>
+        <li><a href="index.html#prepare">How to whisk</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-open" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 7h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="product-root" class="product-main"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30"> Kumo Matcha</a>
+      <p>© 2026 Kumo Matcha. Made with care.</p>
+      <ul><li><a href="index.html#shop">Shop</a></li><li><a href="index.html#story">Farm</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact</a></li></ul>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="ship-bar"><p id="ship-msg"></p><div class="ship-track"><div class="ship-fill" id="ship-fill"></div></div></div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="drawer-foot">
+      <div class="total"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
