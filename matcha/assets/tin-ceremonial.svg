@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Ceremonial matcha tin">
+  <defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#2f5320"/><stop offset=".45" stop-color="#4f7d33"/><stop offset="1" stop-color="#2a4a1c"/></linearGradient>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#b08a3e"/><stop offset=".45" stop-color="#e7c77a"/><stop offset="1" stop-color="#9c7834"/></linearGradient></defs>
+  <ellipse cx="150" cy="262" rx="84" ry="12" fill="#000" opacity=".1"/>
+  <rect x="80" y="80" width="140" height="180" rx="10" fill="url(#t)"/>
+  <rect x="76" y="58" width="148" height="44" rx="8" fill="url(#l)"/>
+  <rect x="98" y="122" width="104" height="104" rx="4" fill="#f4eedd"/>
+  <circle cx="150" cy="162" r="24" fill="none" stroke="#3f6b2a" stroke-width="5" stroke-dasharray="120 40" stroke-linecap="round"/>
+  <path d="M140 172c0-10 7-17 18-19-1 11-8 19-18 19z" fill="#8fb34a"/>
+  <rect x="116" y="198" width="68" height="5" rx="2.5" fill="#3f6b2a"/>
+  <rect x="126" y="209" width="48" height="4" rx="2" fill="#b9a77c"/>
+</svg>

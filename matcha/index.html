@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kumo Matcha — Stone-ground matcha from Uji</title>
+  <meta name="description" content="Shade-grown, stone-ground Japanese matcha. Ceremonial and daily grades, starter kits and latte blends, shipped fresh.">
+  <meta name="theme-color" content="#3f6b2a">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announce">Free shipping on orders over $50 · Harvested spring 2026</div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="36" height="36"> Kumo Matcha</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#story">Our farm</a></li>
+        <li><a href="#prepare">How to whisk</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-open" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 7h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Single-origin · Uji, Kyoto</p>
+        <h1>Calm, <em>whisked</em> into a cup.</h1>
+        <p class="lede">Shade-grown for 28 days and slowly stone-ground, our matcha is bright, sweet and never bitter. Ready in a minute, steady for hours.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-primary">Shop matcha</a>
+          <a href="#prepare" class="btn btn-ghost">How to whisk</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>4.9★</strong><span>2,300+ reviews</span></li>
+          <li><strong>28 days</strong><span>shade-grown</span></li>
+          <li><strong>100%</strong><span>organic leaf</span></li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <img src="assets/hero-bowl.svg" alt="A bowl of frothy matcha beside a bamboo whisk" width="560" height="500">
+      </div>
+    </section>
+
+    <section class="strip" aria-label="Highlights">
+      <div class="container strip-inner">
+        <span>🍃 JAS Organic</span><span>Stone-milled</span><span>Lab-tested</span><span>Nitrogen-sealed</span><span>Ships in 24h</span>
+      </div>
+    </section>
+
+    <section class="shop container" id="shop">
+      <div class="section-head">
+        <p class="eyebrow">The collection</p>
+        <h2>Find your matcha</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="tea">Matcha</button>
+        <button class="chip" data-filter="kit">Kits</button>
+      </div>
+      <div class="grid" id="product-grid"></div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="container story-inner">
+        <div class="story-copy">
+          <p class="eyebrow">From leaf to bowl</p>
+          <h2>Grown slowly, ground slower.</h2>
+          <p>We work with one family farm in the hills of Uji. Each spring, the youngest leaves are shaded, hand-picked, steamed and stone-ground at about 40 grams an hour, so the powder stays cool, green and full of flavour.</p>
+        </div>
+        <ol class="steps">
+          <li><span class="step-icon">☁️</span><h3>Shade</h3><p>Covered for 28 days to build sweetness and colour.</p></li>
+          <li><span class="step-icon">🌿</span><h3>Pick</h3><p>Only the first, most tender spring leaves.</p></li>
+          <li><span class="step-icon">🪨</span><h3>Grind</h3><p>Granite mills turn leaf into silky powder.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="prepare container" id="prepare">
+      <div class="section-head">
+        <p class="eyebrow">Ritual</p>
+        <h2>Whisk the perfect bowl</h2>
+      </div>
+      <ol class="prep-list">
+        <li><span class="num">1</span><h3>Sift</h3><p>2 scoops (about 2 g) into a warm bowl.</p></li>
+        <li><span class="num">2</span><h3>Pour</h3><p>70 ml of water at 75–80 °C. Never boiling.</p></li>
+        <li><span class="num">3</span><h3>Whisk</h3><p>Quick "M" strokes for 20 seconds until frothy.</p></li>
+        <li><span class="num">4</span><h3>Sip</h3><p>Enjoy straight, or top with milk for a latte.</p></li>
+      </ol>
+    </section>
+
+    <section class="reviews container" id="reviews">
+      <div class="section-head">
+        <p class="eyebrow">Kind words</p>
+        <h2>Loved by slow mornings</h2>
+      </div>
+      <div class="review-grid">
+        <figure class="review"><blockquote>"Smooth, sweet, zero bitterness. It replaced my second coffee completely."</blockquote><figcaption>★★★★★ — Mai T.</figcaption></figure>
+        <figure class="review"><blockquote>"The starter kit made it easy. My first bowl actually had foam!"</blockquote><figcaption>★★★★★ — Daniel R.</figcaption></figure>
+        <figure class="review"><blockquote>"Gorgeous colour. The daily grade is perfect in iced lattes."</blockquote><figcaption>★★★★★ — Linh P.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container news-inner">
+        <div>
+          <h2>Get 10% off your first order</h2>
+          <p>Recipes, harvest news and early access to limited lots.</p>
+        </div>
+        <form id="news-form" class="news-form">
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <button class="btn btn-light" type="submit">Subscribe</button>
+          <p class="form-msg" id="news-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30"> Kumo Matcha</a>
+      <p>© 2026 Kumo Matcha. Made with care.</p>
+      <ul><li><a href="#shop">Shop</a></li><li><a href="#story">Farm</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact</a></li></ul>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="ship-bar"><p id="ship-msg"></p><div class="ship-track"><div class="ship-fill" id="ship-fill"></div></div></div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="drawer-foot">
+      <div class="total"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

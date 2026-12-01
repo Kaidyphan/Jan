@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Matcha starter kit with bowl, whisk and spoon">
+  <ellipse cx="150" cy="262" rx="120" ry="12" fill="#000" opacity=".1"/>
+  <rect x="36" y="200" width="228" height="56" rx="8" fill="#c9a660"/>
+  <rect x="36" y="200" width="228" height="12" rx="6" fill="#ddbd7c"/>
+  <path d="M60 140h120c0 44-26 66-60 66s-60-22-60-66z" fill="#f2c9b8"/>
+  <path d="M60 140h120c0 10-2 18-5 26H65c-3-8-5-16-5-26z" fill="#e7ad97"/>
+  <ellipse cx="120" cy="140" rx="60" ry="14" fill="#d99a84"/>
+  <ellipse cx="120" cy="141" rx="52" ry="10" fill="#9fc152"/>
+  <circle cx="108" cy="140" r="2.5" fill="#e4efb4"/><circle cx="132" cy="143" r="2" fill="#e4efb4"/>
+  <g transform="translate(222 196)">
+    <rect x="-10" y="-34" width="20" height="40" rx="8" fill="#d9b874"/>
+    <path d="M-26-30C-28-70-14-96 0-102 14-96 28-70 26-30z" fill="#f0dfb4"/>
+    <g stroke="#c9a660" stroke-width="2" fill="none"><path d="M-18-30C-18-64-8-88 0-98"/><path d="M-6-30C-5-66-2-88 0-98"/><path d="M18-30C18-64 8-88 0-98"/><path d="M6-30C5-66 2-88 0-98"/></g>
+    <ellipse cx="0" cy="-30" rx="26" ry="5" fill="#d7b978"/>
+  </g>
+  <rect x="58" y="222" width="150" height="8" rx="4" fill="#efe0b8" transform="rotate(-3 130 226)"/>
+</svg>

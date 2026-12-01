@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Iced matcha latte">
+  <ellipse cx="150" cy="268" rx="70" ry="10" fill="#000" opacity=".1"/>
+  <path d="M92 70h116l-12 190c0 5-4 8-9 8h-74c-5 0-9-3-9-8z" fill="#f7f4ea" opacity=".9"/>
+  <path d="M100 170h100l-5 90c0 4-3 6-7 6h-76c-4 0-7-2-7-6z" fill="#f4eedd"/>
+  <path d="M97 120h106l-3 56c-34 10-66 10-100 0z" fill="#8fb34a"/>
+  <path d="M100 176c34 10 66 10 100 0l-1 10c-32 10-66 10-98 0z" fill="#c4d98a"/>
+  <rect x="112" y="132" width="26" height="24" rx="5" fill="#fff" opacity=".7" transform="rotate(-10 125 144)"/>
+  <rect x="152" y="196" width="24" height="22" rx="5" fill="#fff" opacity=".8" transform="rotate(12 164 207)"/>
+  <rect x="168" y="30" width="10" height="160" rx="5" fill="#3f6b2a" transform="rotate(14 173 110)"/>
+  <path d="M92 70h116" stroke="#d8d2bf" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Daily matcha pouch">
+  <ellipse cx="150" cy="266" rx="90" ry="12" fill="#000" opacity=".1"/>
+  <path d="M74 60h152l10 196c0 6-4 10-10 10H74c-6 0-10-4-10-10z" fill="#e9d9b8"/>
+  <path d="M74 60h152l2 30H72z" fill="#d8c398"/>
+  <path d="M64 256 74 60" stroke="#c9b285" stroke-width="2"/>
+  <rect x="80" y="70" width="140" height="6" rx="3" fill="#bfa877"/>
+  <path d="M64 170h172l4 78H60z" fill="#8fb34a"/>
+  <path d="M60 170c40 18 140 18 176 0" fill="#a5c560"/>
+  <circle cx="150" cy="130" r="26" fill="#3f6b2a"/>
+  <path d="M138 140c0-12 8-20 22-22-2 13-10 22-22 22z" fill="#c9df7e"/>
+  <rect x="106" y="210" width="88" height="7" rx="3.5" fill="#f4eedd"/>
+  <rect x="122" y="224" width="56" height="5" rx="2.5" fill="#e3ecc9"/>
+</svg>
