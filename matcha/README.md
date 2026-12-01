@@ -1,5 +1,7 @@
 # Kumo Matcha — shop website
 
+
+![Kumo Matcha preview](preview.png)
 A static storefront for selling matcha. Plain HTML, CSS and JavaScript, no build step.
 Open `index.html` in a browser (or run `python3 -m http.server` in this folder).
 
